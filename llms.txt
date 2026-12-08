@@ -1,0 +1,31 @@
+# Leptozan Review Guide
+
+> Independent, affiliate-funded review site about Leptozan, a stimulant-free mineral supplement for weight management. We are not the manufacturer or seller. Facts checked 8 December 2026.
+
+## Key facts
+- Leptozan comes as 60 capsules per bottle; the vendor says 2 capsules daily (30 servings).
+- No allergen list is published; vendor-stated vegan, gluten-free, stimulant-free.
+- Only sold through the official website; checkout via BuyGoods.
+- Refunds: 90 days from shipping; all bottles must be returned at the buyer's cost.
+- No clinical trial of the finished product was found; the sales page's cited weight result is unverified.
+- The official site lists six ionic minerals on the order page but BHB salts on the homepage.
+- Label lines (per serving): Ionic Magnesium; Ionic Potassium; Ionic Zinc; Ionic Chromium; Ionic Selenium; Natural Calcium & Chloride
+- Prices per order page: 2 Bottles · Try It $79/bottle, total $158 (Plus $9.95 shipping), 6 Bottles · Lowest Per Bottle $49/bottle, total $294 (Free shipping (vendor offer)), 3 Bottles $69/bottle, total $207 (Free shipping (vendor offer))
+- Seller guarantee: 90 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://leptozan-reviews.vercel.app/): overview and product information
+- [Benefits](https://leptozan-reviews.vercel.app/#benefits)
+- [How It Works](https://leptozan-reviews.vercel.app/#how-it-works)
+- [Ingredients](https://leptozan-reviews.vercel.app/#ingredients)
+- [Comparison](https://leptozan-reviews.vercel.app/#comparison)
+- [Pricing](https://leptozan-reviews.vercel.app/#pricing)
+- [FAQ](https://leptozan-reviews.vercel.app/#faqs)
+- [Sources](https://leptozan-reviews.vercel.app/#sources): educational resources
+- [Privacy Policy](https://leptozan-reviews.vercel.app/privacy-policy/)
+- [Terms of Use](https://leptozan-reviews.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://leptozan-reviews.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://leptozan-reviews.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://leptozan-reviews.vercel.app/shipping-policy/)
+- [Refund Policy](https://leptozan-reviews.vercel.app/refund-policy/)
